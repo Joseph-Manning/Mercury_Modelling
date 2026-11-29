@@ -1,0 +1,7 @@
+numpy
+matplotlib
+burnman
+csv
+pandas
+itertools
+scipy
